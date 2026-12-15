@@ -29,8 +29,7 @@ Cloudflare Workers.
    `vidfast.io`, `vidfast.me`, `vidfast.net`, `vidfast.pm`, `vidfast.xyz`, `vidfast.vc`).
 2. A Cloudflare block page or 403/429/52x response makes the proxy try the next mirror.
 3. HTML, CSS, JS and JSON responses are rewritten so links and assets stay inside `/vf/*`.
-   HTML also gets a small shim that sends `fetch`, `XMLHttpRequest`, `WebSocket` and link clicks
-   through `/vf/*`.
+   HTML also gets a small shim that sends `fetch`, `XMLHttpRequest` and link clicks through `/vf/*`.
 4. Binary responses (video segments, images) stream straight through. `Range` headers are forwarded.
 5. If every mirror blocks the server, the player shows a clear message with direct mirror links
    instead of a broken iframe.
